@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [2.4.2] - 2026-12-01
+- sensorsdaemon: replace shikra symlink creation with tmpfiles.d rule
+
 ## [2.4.1] - 2026-11-25
 - sensorsdaemon: stop removing existing symlink targets before relinking
 - config, sensorsdaemon: drop optional systemd conditional and shikra registry vars
